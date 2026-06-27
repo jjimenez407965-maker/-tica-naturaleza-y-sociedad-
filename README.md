@@ -1,1 +1,1 @@
-# -tica-naturaleza-y-sociedad-
+Etica-naturaleza-y-sociedad-
